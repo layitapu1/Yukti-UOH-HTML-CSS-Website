@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Bitcount Single", system-ui;
+}
+
+.header
+{
+    min-height: 100vh;
+    width : 100%;
+    background-image: linear-gradient(rgba(4,9,30, 0.7), rgba(4,9,30,0.7)),url(/images/finalfinal.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+nav{
+    display: flex;
+    padding: 0% 0%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img{
+    width: 150px;
+    /* margin-left: -70px;
+    margin-top: -30px; */
+    /* height:100px; */
+}
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+
+.nav-links ul li a{
+    color: #dc7f28;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+.nav-links ul li::after
+{
+    content:'';
+    width: 0%;
+    height: 2px;
+    background: #fff;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+.nav-links ul li:hover::after{
+     width:100%;
+}
+
+.textbox{
+    width: 90%;
+    color:#fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+.textbox h1{
+    font-size: 62px;
+}
+.textbox p{
+    margin: 10px o 40px;
+    font-size: 20px;
+    color: #fff;
+}
+.textbox a{
+    font-size: 20px;
+    color:#fff;
+}
+.hero-btn
+{
+    display: inline-block;
+    text-decoration: none;
+    color:#fff;
+    border:1px solid #fff;
+    padding: 12px 34px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+}
+
+.hero-btn:hover{
+    border: 1px solid #dc7f28;
+    background: #dc7f28;
+    transition: 1s;
+}
+
